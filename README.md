@@ -13,7 +13,7 @@
 | 7 | 2026年11月12日 | pandas復習2 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-7.md | 
 | 8 | 2026年11月19日 | pandas復習3 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-8.md | 
 | 9 | 2026年11月26日 | matplotlib, pandas, seabornによるデータ解析 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-9.md | 
-| 10 | 2026年12月3日 | GeoPandas1 |  | 
+| 10 | 2026年12月3日 | GeoPandas1 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-10.md | 
 | - | 2026年12月10日 | 休講 | なし | 
 | 11 | 2026年12月17日 | GeoPandas2 |  | 
 | 12 | 2026年12月24日 | GeoPandas3 |  | 
@@ -29,7 +29,7 @@
 | 6 | 2026年11月5日 | pandas復習1 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-6-ans.md | 
 | 7 | 2026年11月12日 | pandas復習2 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-7-ans.md | 
 | 8 | 2026年11月19日 | pandas復習3 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-8-ans.md | 
-| 9 | 2026年11月26日 | matplotlib, pandas, seabornによるデータ解析 |  | 
+| 9 | 2026年11月26日 | matplotlib, pandas, seabornによるデータ解析 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-9-ans.md | 
 | 10 | 2026年12月3日 | GeoPandas1 |  | 
 | 11 | 2026年12月17日 | GeoPandas2 |  | 
 | 12 | 2026年12月24日 | GeoPandas3 |  | 
