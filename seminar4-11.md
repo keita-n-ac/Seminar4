@@ -29,7 +29,8 @@
 | `hokkaido_areas.geojson` | 第10回で使用した北海道14地域の地図 | `area_name`, `geometry` |
 | `area_stats.csv` | 14地域の授業用統計データ | `area_name`, `population`, `visitors`, `spending` |
 
-**重要：** `area_stats.csv` の人口・来訪者数・消費金額は，授業の練習のために作成した**架空の数値**です．実際の統計情報や予測値ではありません．
+- itossにある``hokkaido_areas.geojson.zip``を解凍して使ってください．
+- **重要：** `area_stats.csv` の人口・来訪者数・消費金額は，授業の練習のために作成した**架空の数値**です．実際の統計情報や予測値ではありません．
 
 統計CSVの列は次のとおりです．
 
