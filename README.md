@@ -16,7 +16,7 @@
 | 10 | 2026年12月3日 | GeoPandas1 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-10.md | 
 | - | 2026年12月10日 | 休講 | なし | 
 | 11 | 2026年12月17日 | GeoPandas2 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-11.md | 
-| 12 | 2026年12月24日 | GeoPandas3 |  | 
+| 12 | 2026年12月24日 | GeoPandas3 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-12.md | 
 
 ### 解答例
 | 回数 | 日付         | 内容 | 資料ページ | 
@@ -31,5 +31,5 @@
 | 8 | 2026年11月19日 | pandas復習3 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-8-ans.md | 
 | 9 | 2026年11月26日 | matplotlib, pandas, seabornによるデータ解析 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-9-ans.md | 
 | 10 | 2026年12月3日 | GeoPandas1 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-10-ans.md | 
-| 11 | 2026年12月17日 | GeoPandas2 |  | 
+| 11 | 2026年12月17日 | GeoPandas2 | https://github.com/keita-n-ac/Seminar4/blob/main/seminar4-11-ans.md | 
 | 12 | 2026年12月24日 | GeoPandas3 |  | 
